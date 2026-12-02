@@ -10,7 +10,7 @@ The figures and numerical results are from the manuscript **Compositional Advers
 
 The original table images omit the numbered paragraph captions and retain every column heading, method name, value, underline, boldface, and original row highlight. Table images are lossless crops of the PDF rendering. The paper PDF itself remains excluded.
 
-Author names and contribution roles are retained; institutional affiliations and the Contact section are not displayed. The abstract is condensed for the webpage.
+Author names and contribution roles are retained; institutional affiliations and the Contact section are not displayed.
 
 Icon provenance and license notices are in `assets/icons/SOURCES.md`.
 
