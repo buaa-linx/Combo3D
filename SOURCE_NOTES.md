@@ -1,6 +1,6 @@
 # Scientific material and assets
 
-The figures and numerical results are from the manuscript **Beyond Isolated Corruptions: Benchmarking 3D Robust Perception across Compositional Adversity Space**. The manuscript PDF is not included in this repository.
+The figures and numerical results are from the manuscript **Compositional Adversity in 3D Perception: From Corruption Synthesis to Specialist Routing**. The manuscript PDF is not included in this repository.
 
 - CARE architecture: manuscript Figure 4.
 - Clean-trained robustness evaluation: original Figure 5, including all six radar plots and method legends. Metrics are averaged over applicable corruption types and severity levels.
