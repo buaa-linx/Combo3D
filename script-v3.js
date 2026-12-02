@@ -1,5 +1,5 @@
 "use strict";
-const config = window.ComboBenchConfig || {};
+const config = window.Combo3DConfig || {};
 const safeUrl = value => typeof value === "string" && value.trim() && !/^(?:javascript|data|vbscript):/i.test(value.trim()) ? value.trim() : null;
 const resourceNames = {paper:"Paper",code:"Code",data:"Data"};
 const resourceDialog = document.getElementById("resource-dialog");

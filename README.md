@@ -1,17 +1,16 @@
-# ComboBench
+# Combo3D
 
-ComboBench studies robust 3D perception under compositional camera–LiDAR corruptions. The project page introduces the configurable ComboGen pipeline, the CARE framework, corrupted observation examples, and experimental results on nuScenes-Combo and KITTI-Combo.
+Combo3D studies robust 3D perception under compositional camera–LiDAR corruptions. The project page introduces the configurable ComboGen pipeline, the CARE framework, corrupted observation examples, and experimental results on nuScenes-Combo and KITTI-Combo.
 
 ## Project page
 
-[Visit the project page](https://buaa-linx.github.io/ComboBench/)
+[Visit the project page](https://buaa-linx.github.io/Combo3D/)
 
 ## Resource status
 
 - Paper PDF: not publicly released yet.
-- Code button: [official implementation repository](https://github.com/buaa-linx/ComboBench-code).
-- The Paper button currently links to the official implementation repository.
-- Data button: [ComboBench dataset on Hugging Face](https://huggingface.co/datasets/linchunmian/ComboBench).
+- The Paper and Code buttons currently link to the project page.
+- Data button: [Combo3D dataset on Hugging Face](https://huggingface.co/datasets/linchunmian/ComboBench).
 - Qualitative Results: one shared video player with dataset and corruption-composition selectors; two videos are available for each of nuScenes-combo and KITTI-combo.
 
 ## Website source
@@ -38,4 +37,4 @@ The typography and video presentation of this project page were inspired by [Aca
 
 This standalone repository serves the project page from the repository root. Set Settings → Pages → Source to Deploy from a branch, branch `main`, folder `/ (root)`.
 
-The four video URLs currently point to the public source repository. Run **Actions → Sync website videos → Run workflow** once to copy the MP4 files locally and change the config to local paths. Do this before making the source repository private.
+The four qualitative videos are served from `assets/videos/`.

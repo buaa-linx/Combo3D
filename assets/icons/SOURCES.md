@@ -16,5 +16,5 @@ Downloaded on 2026-10-30. These are local SVG assets, so the webpage does not de
 - The hero should show exactly **Paper / Code / Data**. Code uses the GitHub white Invertocat; the arXiv file is kept in reserve.
 - Lucide icons use `stroke="currentColor"` and a 24×24 viewBox. Inline SVG inherits the surrounding text color. If used as an external `<img>` on a dark button, apply `filter: brightness(0) invert(1)` to these functional icons.
 - `github.svg` is already the official white artwork. Give it an approximately 19×19 CSS box with `object-fit: contain`; do not distort its 98×96 proportions or apply the Lucide inversion filter.
-- GitHub's official guidance permits its logo as a link to a GitHub profile or project, calls for secondary placement, and specifies high contrast without graphic effects. It must not be used as the ComboBench project logo or to imply endorsement.
+- GitHub's official guidance permits its logo as a link to a GitHub profile or project, calls for secondary placement, and specifies high contrast without graphic effects. It must not be used as the Combo3D project logo or to imply endorsement.
 - Two video placeholders can share the same Lucide `video.svg` icon. Keep the dataset names (nuScenes / KITTI) as text rather than inventing dataset brand marks.

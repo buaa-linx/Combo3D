@@ -2,10 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="ComboBench: a configurable benchmark and corruption-aware expert framework for robust 3D perception under compositional sensing degradations.">
+<meta name="description" content="Combo3D: a configurable benchmark and corruption-aware expert framework for robust 3D perception under compositional sensing degradations.">
 <meta name="theme-color" content="#ffffff"><title>Beyond Isolated Corruptions: Benchmarking 3D Robust Perception</title>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles-v3.css?v=9">
-<script src="site-config.js?v=18" defer></script><script src="script-v3.js?v=17" defer></script>
+<script src="site-config.js?v=19" defer></script><script src="script-v3.js?v=18" defer></script>
 <link rel="stylesheet" href="styles-v9.css?v=16"></head>
 
 <body><a class="skip-link" href="#main">Skip to content</a>
@@ -17,11 +17,11 @@
 
 <p class="contribution-note"><sup>*</sup> Equal contribution  ·  <sup>†</sup> Corresponding authors</p>
 <p id="venue-line" class="venue-line" hidden=""></p><div class="publication-links" aria-label="Publication resources">
-<a class="resource-pill" href="https://buaa-linx.github.io/ComboBench/" target="_blank" rel="noopener" data-resource="paper"><img class="resource-icon" src="assets/icons/paper.svg" alt="" width="20" height="20">Paper</a>
-<a class="resource-pill" href="https://buaa-linx.github.io/ComboBench/" target="_blank" rel="noopener" data-resource="code"><img class="resource-icon github-icon" src="assets/icons/github.svg" alt="" width="20" height="20">Code</a>
+<a class="resource-pill" href="https://buaa-linx.github.io/Combo3D/" target="_blank" rel="noopener" data-resource="paper"><img class="resource-icon" src="assets/icons/paper.svg" alt="" width="20" height="20">Paper</a>
+<a class="resource-pill" href="https://buaa-linx.github.io/Combo3D/" target="_blank" rel="noopener" data-resource="code"><img class="resource-icon github-icon" src="assets/icons/github.svg" alt="" width="20" height="20">Code</a>
 <a class="resource-pill" href="https://huggingface.co/datasets/linchunmian/ComboBench" target="_blank" rel="noopener" data-resource="data"><img class="resource-icon" src="assets/icons/data.svg" alt="" width="20" height="20">Data</a>
 </div></header>
-<section class="section soft-section" id="abstract" aria-labelledby="abstract-title"><div class="content abstract-content"><h2 id="abstract-title">Abstract</h2><p>Performance under nominal sensing conditions alone offers an incomplete picture of perception robustness. Existing corruption benchmarks largely focus on isolated perturbations or a limited set of mixtures, leaving the interaction between heterogeneous degradations insufficiently characterized. We introduce <strong>ComboBench</strong>, a compositional robustness benchmark built on a configurable generation pipeline, <strong>ComboGen</strong>. The pipeline organizes over 30 atomic operators into five mechanism-grounded taxonomies and synthesizes physically compatible compositions with controlled operator order and severity. We further propose <strong>CARE</strong>, a Corruption-Aware Routing Expert framework that combines degradation-aware expert selection, corruption-responsive feature adaptation, and reliability-guided multimodal fusion. Experiments on <strong>nuScenes-Combo</strong> and <strong>KITTI-Combo</strong> diagnose the vulnerability of 18 clean-trained detectors and assess robustness under category-balanced mixtures and free-form compositions. Ablations and visualizations examine component contributions, routing behavior, and generalization to unseen combinations.</p></div></section>
+<section class="section soft-section" id="abstract" aria-labelledby="abstract-title"><div class="content abstract-content"><h2 id="abstract-title">Abstract</h2><p>Performance under nominal sensing conditions alone offers an incomplete picture of perception robustness. Existing corruption benchmarks largely focus on isolated perturbations or a limited set of mixtures, leaving the interaction between heterogeneous degradations insufficiently characterized. We introduce <strong>Combo3D</strong>, a compositional robustness benchmark built on a configurable generation pipeline, <strong>ComboGen</strong>. The pipeline organizes over 30 atomic operators into five mechanism-grounded taxonomies and synthesizes physically compatible compositions with controlled operator order and severity. We further propose <strong>CARE</strong>, a Corruption-Aware Routing Expert framework that combines degradation-aware expert selection, corruption-responsive feature adaptation, and reliability-guided multimodal fusion. Experiments on <strong>nuScenes-Combo</strong> and <strong>KITTI-Combo</strong> diagnose the vulnerability of 18 clean-trained detectors and assess robustness under category-balanced mixtures and free-form compositions. Ablations and visualizations examine component contributions, routing behavior, and generalization to unseen combinations.</p></div></section>
 <section class="section highlights content" id="highlights" aria-labelledby="highlights-title"><h2 id="highlights-title">Highlights</h2><dl class="benchmark-facts" aria-label="Benchmark at a glance">
 <div class="fact-card"><dt>Atomic operators</dt><dd>30<span>+</span></dd></div>
 <div class="fact-card"><dt>Corruption taxonomies</dt><dd>5</dd></div>
@@ -66,14 +66,14 @@
     <noscript><p class="source-note">Also watch <a href="assets/videos/snow_beam_cutout.mp4">Snow-Beam Omission-Cluster Cutout on nuScenes-combo</a>.</p></noscript>
   </div>
 </div></section>
-<section class="section citation-section content" id="citation" aria-labelledby="citation-title"><div class="citation-heading"><h2 id="citation-title">BibTeX</h2><button type="button" id="copy-citation">Copy BibTeX</button></div><pre><code id="bibtex">@misc{combobench,
+<section class="section citation-section content" id="citation" aria-labelledby="citation-title"><div class="citation-heading"><h2 id="citation-title">BibTeX</h2><button type="button" id="copy-citation">Copy BibTeX</button></div><pre><code id="bibtex">@misc{combo3d,
   title  = {Beyond Isolated Corruptions: Benchmarking 3D Robust
             Perception across Compositional Adversity Space},
   author = {Lin, Chunmian and Pang, Haobing and Yang, Lei
             and Han, Xu and Tian, Daxin}
 }</code></pre><p class="source-note">Beyond Isolated Corruptions · Citation</p><span id="copy-status" class="sr-only" role="status"></span></section>
 </main>
-<footer class="site-footer"><div class="content"><p><strong>ComboBench</strong> · Beyond Isolated Corruptions</p><p class="footer-note">Benchmarking robust 3D perception under compositional adversity.</p><p><a href="#top">Back to top ↑</a></p></div></footer>
+<footer class="site-footer"><div class="content"><p><strong>Combo3D</strong> · Beyond Isolated Corruptions</p><p class="footer-note">Benchmarking robust 3D perception under compositional adversity.</p><p><a href="#top">Back to top ↑</a></p></div></footer>
 <dialog id="image-dialog" class="image-dialog" aria-label="Enlarged paper figure"><button type="button" id="dialog-close" class="dialog-close" aria-label="Close enlarged figure">Close ×</button><img id="dialog-image" alt=""><p id="dialog-caption"></p></dialog>
 <dialog id="resource-dialog" class="resource-dialog" aria-labelledby="resource-dialog-title"><button type="button" id="resource-dialog-close" class="dialog-close" aria-label="Close resource notice">Close ×</button><span class="placeholder-badge">Reserved resource</span><h2 id="resource-dialog-title">Resource link pending</h2><p id="resource-dialog-message"></p><button type="button" class="notice-dismiss" id="resource-dismiss">Got it</button></dialog>
 </body></html>
